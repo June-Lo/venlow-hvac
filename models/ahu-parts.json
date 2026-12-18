@@ -1,0 +1,574 @@
+{
+  "model": "ahu.glb",
+  "units": "meters",
+  "up": "+Y",
+  "airflow": "+X",
+  "front_faces": "+Z",
+  "root": "AHU",
+  "notes": "centre = world position of each node (its origin). explode = offset to add to the node position at full explode. Children move with their parent; blades rotate about their local Z (glTF), 0 = closed.",
+  "parts": [
+    {
+      "name": "casing_top",
+      "label": "Top panel",
+      "centre": [
+        0.0,
+        2.005,
+        0.0
+      ],
+      "explode": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "order": 1,
+      "materials": [
+        "M_Casing_PowderCoat"
+      ]
+    },
+    {
+      "name": "damper_return",
+      "label": "Return air damper",
+      "centre": [
+        -1.75,
+        2.065,
+        0.0
+      ],
+      "explode": [
+        0.0,
+        2.3,
+        0.0
+      ],
+      "order": 1,
+      "materials": [
+        "M_Steel_Galvanized"
+      ],
+      "children": [
+        {
+          "name": "damper_return_blade_01",
+          "label": "Damper blade",
+          "centre": [
+            -1.93,
+            2.07,
+            0.0
+          ],
+          "local_position": [
+            -0.18,
+            0.005,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": -90
+        },
+        {
+          "name": "damper_return_blade_02",
+          "label": "Damper blade",
+          "centre": [
+            -1.81,
+            2.07,
+            0.0
+          ],
+          "local_position": [
+            -0.06,
+            0.005,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": -90
+        },
+        {
+          "name": "damper_return_blade_03",
+          "label": "Damper blade",
+          "centre": [
+            -1.69,
+            2.07,
+            0.0
+          ],
+          "local_position": [
+            0.06,
+            0.005,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": -90
+        },
+        {
+          "name": "damper_return_blade_04",
+          "label": "Damper blade",
+          "centre": [
+            -1.57,
+            2.07,
+            0.0
+          ],
+          "local_position": [
+            0.18,
+            0.005,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": -90
+        }
+      ]
+    },
+    {
+      "name": "casing_front",
+      "label": "Front access panel",
+      "centre": [
+        0.0,
+        1.09,
+        0.976
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        2.6
+      ],
+      "order": 0,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Frame_Graphite"
+      ],
+      "fade_out": true
+    },
+    {
+      "name": "access_door_01",
+      "label": "Access door, mixing and filter section",
+      "centre": [
+        -1.638,
+        1.09,
+        1.0315
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "order": 0,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Frame_Graphite"
+      ],
+      "fade_out": true
+    },
+    {
+      "name": "access_door_02",
+      "label": "Access door, fan section",
+      "centre": [
+        0.662,
+        1.09,
+        1.0315
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "order": 0,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Frame_Graphite"
+      ],
+      "fade_out": true
+    },
+    {
+      "name": "access_door_03",
+      "label": "Access door, discharge section",
+      "centre": [
+        1.822,
+        1.09,
+        1.0315
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "order": 0,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Frame_Graphite"
+      ],
+      "fade_out": true
+    },
+    {
+      "name": "casing_back",
+      "label": "Rear panel",
+      "centre": [
+        0.0,
+        1.09,
+        -0.97
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        -1.5
+      ],
+      "order": 1,
+      "materials": [
+        "M_Casing_PowderCoat"
+      ]
+    },
+    {
+      "name": "casing_frame",
+      "label": "Casing frame",
+      "centre": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Frame_Graphite"
+      ]
+    },
+    {
+      "name": "base_rail",
+      "label": "Base rail",
+      "centre": [
+        0.0,
+        0.0975,
+        0.0
+      ],
+      "explode": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Frame_Graphite"
+      ]
+    },
+    {
+      "name": "damper_outdoor",
+      "label": "Outdoor air damper",
+      "centre": [
+        -2.21,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        -1.5,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Steel_Galvanized",
+        "M_Frame_Graphite"
+      ],
+      "children": [
+        {
+          "name": "damper_blade_01",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            0.4108,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            -0.6792,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        },
+        {
+          "name": "damper_blade_02",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            0.6825,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            -0.4075,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        },
+        {
+          "name": "damper_blade_03",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            0.9542,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            -0.1358,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        },
+        {
+          "name": "damper_blade_04",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            1.2258,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            0.1358,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        },
+        {
+          "name": "damper_blade_05",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            1.4975,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            0.4075,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        },
+        {
+          "name": "damper_blade_06",
+          "label": "Damper blade",
+          "centre": [
+            -2.19,
+            1.7692,
+            0.0
+          ],
+          "local_position": [
+            0.02,
+            0.6792,
+            0.0
+          ],
+          "rotate_axis": [
+            0,
+            0,
+            1
+          ],
+          "closed_at": 0,
+          "open_at_deg": 90
+        }
+      ]
+    },
+    {
+      "name": "filter_bank",
+      "label": "Panel filter bank",
+      "centre": [
+        -1.3,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        -0.95,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Steel_Galvanized",
+        "M_Filter_Media"
+      ]
+    },
+    {
+      "name": "coil_heating",
+      "label": "Heating coil",
+      "centre": [
+        -0.92,
+        1.0325,
+        -0.1071
+      ],
+      "explode": [
+        -0.55,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Steel_Galvanized",
+        "M_Fin_Aluminium",
+        "M_Pipe_Copper"
+      ]
+    },
+    {
+      "name": "coil_cooling",
+      "label": "Cooling coil",
+      "centre": [
+        -0.52,
+        1.035,
+        -0.1071
+      ],
+      "explode": [
+        -0.2,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Steel_Galvanized",
+        "M_Fin_Aluminium",
+        "M_Pipe_Copper"
+      ]
+    },
+    {
+      "name": "fan_housing",
+      "label": "Fan inlet bulkhead and isolated skid",
+      "centre": [
+        0.72,
+        1.0875,
+        0.0
+      ],
+      "explode": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Steel_Galvanized",
+        "M_Frame_Graphite"
+      ]
+    },
+    {
+      "name": "fan_wheel",
+      "label": "Plenum fan wheel",
+      "centre": [
+        0.4075,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        0.25,
+        0.0,
+        0.9
+      ],
+      "order": 2,
+      "materials": [
+        "M_Fan_Accent",
+        "M_Steel_Galvanized"
+      ],
+      "spin_axis": [
+        1,
+        0,
+        0
+      ],
+      "note": "rotate around local +X (the airflow axis); origin is on the axis"
+    },
+    {
+      "name": "motor",
+      "label": "Fan motor",
+      "centre": [
+        0.97,
+        1.1175,
+        0.0
+      ],
+      "explode": [
+        0.7,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Frame_Graphite",
+        "M_Steel_Galvanized"
+      ]
+    },
+    {
+      "name": "discharge_plenum",
+      "label": "Discharge plenum",
+      "centre": [
+        2.0375,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        1.1,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Casing_PowderCoat",
+        "M_Steel_Galvanized"
+      ]
+    },
+    {
+      "name": "supply_collar",
+      "label": "Supply duct collar",
+      "centre": [
+        2.315,
+        1.09,
+        0.0
+      ],
+      "explode": [
+        1.6,
+        0.0,
+        0.0
+      ],
+      "order": 2,
+      "materials": [
+        "M_Steel_Galvanized"
+      ]
+    }
+  ]
+}

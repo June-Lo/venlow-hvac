@@ -1,0 +1,11 @@
+node_modules/
+shots/
+.taste-skill/
+research/
+tools/
+models/review/
+models/scripts/
+models/*.blend
+models/*.blend1
+.review-*
+*.log

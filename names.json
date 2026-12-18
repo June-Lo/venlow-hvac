@@ -1,0 +1,15 @@
+{
+  "name": "Venlow",
+  "trade": "HVAC mechanical engineering design",
+  "coined": true,
+  "searched": true,
+  "date": "2026-12-18",
+  "queries": [
+    { "query": "\"Venlow\" mechanical engineers HVAC", "result": "2 results, both OCR noise in unrelated PDFs (a parks master plan, a hospital standards list); no business of that name" },
+    { "query": "Venlow company venlow.com", "result": "10 results, none named Venlow (Venklo, VennLoop, Venndelo, Venelabs and similar); no business or person of that exact name" }
+  ],
+  "rejected": [
+    { "name": "Plenara", "why": "Plenara Market Studio and Plenara Realty exist (other trades), dropped to be safe" },
+    { "name": "Tharrow", "why": "Tharrow Crane Ltd is a real construction-trade business in British Columbia" }
+  ]
+}
